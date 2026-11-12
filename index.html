@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="OmniSwitch is an advanced network and IT ecosystem for telemetry, diagnostics, threat intelligence, automation, and infrastructure visibility."
+    />
+    <title>OmniSwitch | Advanced Network & IT Ecosystem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand" aria-label="OmniSwitch home">
+          <span class="brand-mark">O</span>
+          <span class="brand-text">OmniSwitch</span>
+        </div>
+        <nav class="topnav" aria-label="Main navigation">
+          <a href="#overview">Overview</a>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#knowledge">Knowledge Center</a>
+          <a href="#integrations">Integrations</a>
+        </nav>
+        <a class="button button-primary" href="#capabilities">Explore platform</a>
+      </header>
+
+      <main>
+        <section class="hero" id="overview">
+          <div class="hero-copy">
+            <p class="eyebrow">Network research, operations, and defense</p>
+            <h1>Advanced network visibility, diagnostics, and automation in one ecosystem.</h1>
+            <p class="lede">
+              OmniSwitch unifies telemetry, passive DNS intelligence, device tracking, high-fidelity diagnostics,
+              security auditing, and AI-assisted operations for modern IT environments.
+            </p>
+            <div class="cta-row">
+              <a class="button button-primary" href="#capabilities">Launch monitoring</a>
+              <a class="button button-secondary" href="#knowledge">View knowledge center</a>
+            </div>
+            <ul class="hero-points" aria-label="Key capabilities">
+              <li>Real-time traffic and DNS telemetry</li>
+              <li>Sub-millisecond latency analysis</li>
+              <li>Threat, compliance, and access intelligence</li>
+            </ul>
+          </div>
+
+          <div class="hero-panel" aria-label="Network monitoring dashboard preview">
+            <div class="panel-head">
+              <span class="dot"></span>
+              <span>Live network map</span>
+            </div>
+            <div class="signal-grid">
+              <div class="signal-box accent">
+                <span class="label">Latency</span>
+                <strong>11ms</strong>
+              </div>
+              <div class="signal-box">
+                <span class="label">Packet loss</span>
+                <strong>0.04%</strong>
+              </div>
+              <div class="signal-box">
+                <span class="label">Endpoints</span>
+                <strong>1,284</strong>
+              </div>
+              <div class="signal-box">
+                <span class="label">Threat feeds</span>
+                <strong>42</strong>
+              </div>
+            </div>
+
+            <div class="mini-table">
+              <div class="row row-header">
+                <span>Domain</span>
+                <span>Device</span>
+                <span>RTT</span>
+              </div>
+              <div class="row">
+                <span>google.com</span>
+                <span>laptop-24</span>
+                <span>11 ms</span>
+              </div>
+              <div class="row">
+                <span>github.io</span>
+                <span>server-02</span>
+                <span>19 ms</span>
+              </div>
+              <div class="row">
+                <span>login.example</span>
+                <span>vpn-01</span>
+                <span>23 ms</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-bar" aria-label="Platform metrics">
+          <div>
+            <strong>99.98%</strong>
+            <span>Availability tracking</span>
+          </div>
+          <div>
+            <strong>200+</strong>
+            <span>Operational modules</span>
+          </div>
+          <div>
+            <strong>12k</strong>
+            <span>Network endpoints</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Threat and health monitoring</span>
+          </div>
+        </section>
+
+        <section class="filter-section" id="capabilities">
+          <div class="section-heading">
+            <p class="eyebrow">Platform capabilities</p>
+            <h2>Everything needed to monitor, secure, and optimize infrastructure.</h2>
+          </div>
+
+          <div class="filter-bar">
+            <label class="search-label" for="feature-filter">Search capabilities</label>
+            <input id="feature-filter" type="search" placeholder="Search by term, feature, or protocol" />
+            <div class="pill-group" aria-label="Feature category filters">
+              <button class="filter-chip is-active" type="button" data-filter="all">All</button>
+              <button class="filter-chip" type="button" data-filter="monitoring">Monitoring</button>
+              <button class="filter-chip" type="button" data-filter="security">Security</button>
+              <button class="filter-chip" type="button" data-filter="operations">Operations</button>
+              <button class="filter-chip" type="button" data-filter="ai">AI & automation</button>
+            </div>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card" data-tags="monitoring telemetry dns">
+              <span class="feature-tag">Monitoring</span>
+              <h3>Centralized Network Telemetry Engine</h3>
+              <p>Collects IPs, MAC addresses, traffic metadata, protocols, timestamps, and bandwidth data into a searchable system.</p>
+            </article>
+
+            <article class="feature-card" data-tags="monitoring dns">
+              <span class="feature-tag">Monitoring</span>
+              <h3>Passive DNS Resolution Mapping</h3>
+              <p>Matches outbound requests to hostnames and domain names to reveal the real destination behind encrypted traffic.</p>
+            </article>
+
+            <article class="feature-card" data-tags="monitoring identity device">
+              <span class="feature-tag">Identity</span>
+              <h3>Device-Based Browser Activity Identification</h3>
+              <p>Links browsing activity to authorized hardware using device identifiers, MAC data, IP history, and device profiles.</p>
+            </article>
+
+            <article class="feature-card" data-tags="monitoring data">
+              <span class="feature-tag">Data</span>
+              <h3>Relational Data Organization</h3>
+              <p>Normalizes telemetry into a relational store tailored for filtering, timeline investigations, and reporting.</p>
+            </article>
+
+            <article class="feature-card" data-tags="diagnostics latency">
+              <span class="feature-tag">Diagnostics</span>
+              <h3>Sub-Millisecond Latency Analysis</h3>
+              <p>Profiles jitter, RTT, and packet loss with high-frequency asynchronous ICMP probing across network paths.</p>
+            </article>
+
+            <article class="feature-card" data-tags="diagnostics routing">
+              <span class="feature-tag">Diagnostics</span>
+              <h3>Hop-by-Hop Path Discovery</h3>
+              <p>Uses variable TTL probes to reveal gateways and isolate bottlenecks across the network path.</p>
+            </article>
+
+            <article class="feature-card" data-tags="security compliance tls">
+              <span class="feature-tag">Security</span>
+              <h3>SSL/TLS Certificate &amp; Cipher Auditor</h3>
+              <p>Inspects client and server handshakes to assess SNI confidence, certificate validity, cipher selection, and TLS posture.</p>
+            </article>
+
+            <article class="feature-card" data-tags="security compliance ports">
+              <span class="feature-tag">Security</span>
+              <h3>Port &amp; Open Service Banner Auditor</h3>
+              <p>Completes TCP handshakes to enumerate listening ports and identify services, versions, and risky exposures.</p>
+            </article>
+
+            <article class="feature-card" data-tags="operations performance">
+              <span class="feature-tag">Operations</span>
+              <h3>Automated MTU Tuning Utility</h3>
+              <p>Finds the maximum supported packet size over a route and removes fragmentation overhead automatically.</p>
+            </article>
+
+            <article class="feature-card" data-tags="operations qos">
+              <span class="feature-tag">Operations</span>
+              <h3>Smart Queue Management (SQM) Mitigator</h3>
+              <p>Applies rate-limiting strategies to tame bufferbloat and keep latency predictable during saturation.</p>
+            </article>
+
+            <article class="feature-card" data-tags="ai automation knowledge">
+              <span class="feature-tag">AI &amp; automation</span>
+              <h3>AI Network Operations Assistant</h3>
+              <p>Lets administrators ask plain-English questions about health, device behavior, outages, and infrastructure context.</p>
+            </article>
+
+            <article class="feature-card" data-tags="ai automation incident">
+              <span class="feature-tag">AI &amp; automation</span>
+              <h3>Intelligent Root Cause Analysis Engine</h3>
+              <p>Correlates logs, events, telemetry, and device history to highlight likely causes before failures spread.</p>
+            </article>
+
+            <article class="feature-card" data-tags="security identity access">
+              <span class="feature-tag">Security</span>
+              <h3>Centralized Identity Management</h3>
+              <p>Creates a unified model for user accounts, groups, access policies, MFA, and privileged sessions.</p>
+            </article>
+
+            <article class="feature-card" data-tags="security identity pem">
+              <span class="feature-tag">Security</span>
+              <h3>Temporary Privileged Access</h3>
+              <p>Grants limited elevated permissions for approved windows to reduce standing privilege and operational risk.</p>
+            </article>
+
+            <article class="feature-card" data-tags="ai operations monitoring">
+              <span class="feature-tag">Operations</span>
+              <h3>Application Performance Monitoring</h3>
+              <p>Tracks application health, errors, dependencies, and bottlenecks so service teams can pinpoint degradation quickly.</p>
+            </article>
+
+            <article class="feature-card" data-tags="operations automation workflow">
+              <span class="feature-tag">Operations</span>
+              <h3>Visual Workflow Builder</h3>
+              <p>Creates event-driven automation plans for network checks, maintenance, configuration routines, and approvals.</p>
+            </article>
+
+            <article class="feature-card" data-tags="monitoring infrastructure reporting">
+              <span class="feature-tag">Monitoring</span>
+              <h3>Unified Infrastructure Analytics Dashboard</h3>
+              <p>Integrates performance, utilization, security posture, and cost metrics into one operational view.</p>
+            </article>
+
+            <article class="feature-card" data-tags="security cloud storage">
+              <span class="feature-tag">Security</span>
+              <h3>Cloud Infrastructure Cost Analyzer</h3>
+              <p>Tracks runtime costs, storage consumption, and spending surges across virtualized and cloud-hosted resources.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="knowledge-section" id="knowledge">
+          <div class="section-heading">
+            <p class="eyebrow">Knowledge center</p>
+            <h2>Integrated technical guidance designed to educate and accelerate investigations.</h2>
+          </div>
+
+          <div class="knowledge-layout">
+            <div class="knowledge-copy">
+              <p>
+                Every feature, setting, command, diagnostic result, and protocol reference can be connected to a concise,
+                context-aware explainer. OmniSwitch turns expertise into a click-to-learn system instead of a separate glossary.
+              </p>
+              <ul>
+                <li>Unified technical knowledge base and cross-referenced explanations</li>
+                <li>Glossary, command references, acronyms, and protocol documentation</li>
+                <li>Context-aware help for settings, results, ports, and system behavior</li>
+              </ul>
+            </div>
+            <div class="knowledge-list" aria-label="Knowledge center references">
+              <div>Unified Technical Knowledge Base</div>
+              <div>Feature &amp; Tool Explanation Engine</div>
+              <div>Protocol, Service &amp; Port Reference Library</div>
+              <div>Command &amp; Configuration Explanation System</div>
+              <div>Interactive Technical Learning &amp; Visualization Center</div>
+              <div>Troubleshooting &amp; Error Explanation Encyclopedia</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="integrations-section" id="integrations">
+          <div class="section-heading">
+            <p class="eyebrow">Extensibility</p>
+            <h2>Connect OmniSwitch to the systems, tools, and APIs your team already depends on.</h2>
+          </div>
+
+          <div class="integration-grid">
+            <div>Universal REST API Gateway</div>
+            <div>Webhook event integrations</div>
+            <div>Plugin &amp; extension framework</div>
+            <div>Custom connector development kit</div>
+            <div>Message queue support</div>
+            <div>Infrastructure-as-code automation</div>
+            <div>Custom dashboard widgets</div>
+            <div>Developer SDK &amp; documentation</div>
+          </div>
+        </section>
+
+        <section class="cta-band">
+          <div>
+            <p class="eyebrow">Built for modern IT</p>
+            <h2>Unify network intelligence, security, and operations in a single command center.</h2>
+          </div>
+          <a class="button button-primary" href="#overview">Return to overview</a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="brand small">
+          <span class="brand-mark">O</span>
+          <span class="brand-text">OmniSwitch</span>
+        </div>
+        <p>Advanced network &amp; IT ecosystem for monitoring, intelligence, and operations.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
